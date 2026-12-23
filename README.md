@@ -8,7 +8,7 @@
 
 - docker
 - task
-- bun
+- bun（1.5以降）
 
 .envに以下を指定
 
@@ -33,3 +33,5 @@ pushしたDockerイメージを実行する際には以下のような環境変�
 ```
 $ DATABASE_URL_BASE: postgresql://postgres:postgres@db:5432
 ```
+
+`check_sql`と`inc_tag`の整形・lint・型チェックは、それぞれのディレクトリで`bun run fmt`、`bun run lint`、`bun run typecheck`を実行
