@@ -5,13 +5,15 @@
   "devDependencies": {
     "@types/bun": "latest"
   },
-  "peerDependencies": {
-    "typescript": "^5.0.0"
-  },
   "dependencies": {
     "pgsql-ast-parser": "^12.0.1"
   },
   "scripts": {
-    "build": "bun build ./index.ts --minify --target=bun --outfile=dist/index.js"
+    "build": "bun build ./index.ts --minify --target=bun --outfile=dist/index.js",
+    "fmt": "bun fmt --no-script --check",
+    "fmt:fix": "bun fmt --no-script",
+    "lint": "bun lint --no-script",
+    "lint:fix": "bun lint --no-script --fix",
+    "typecheck": "bun check --no-script"
   }
 }
